@@ -1,0 +1,22 @@
+@import url('https://googleapis.com');
+
+eva-title{
+
+    font-family: 'Tinos', 'Times New Roman', serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    display:inline-block;
+    transform: scaleX(0.75);
+    transform-origin: left;
+    letter-spacing: -0.02em;
+
+}
+eva-sec{
+
+    font-family: 'arimo', 'Helvetica Neue', Helvetica, sans-serif;
+    font-weight: 700;
+    display:inline-block;
+    transform: scaleX(0.85);
+    transform-origin: left;
+
+}
