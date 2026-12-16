@@ -287,7 +287,7 @@ body {
   border: none;
   width: 90%;
   border-radius: 8px;
-  background-color: #4a90e2;
+  background-color: #707070;
   color: white;
   margin-bottom: 20px;
   cursor: pointer;
@@ -320,7 +320,7 @@ body {
   border: none;
   width: 90%;
   border-radius: 8px;
-  background-color: #5a8d9a;
+  background-color: #707070;
   color: white;
   margin-bottom: 20px;
   cursor: pointer;
@@ -332,7 +332,7 @@ body {
 .evas-main a:hover {
   transform: translateY(-3px);
   transform: scale(1.05);
-  background-color: #5a6d3a;
+  background-color: #6a60e2;
 }
 
 .angels-main {
@@ -357,7 +357,7 @@ body {
   border: none;
   width: 90%;
   border-radius: 8px;
-  background-color: #5a8d9a;
+  background-color: #707070;
   color: white;
   margin-bottom: 20px;
   cursor: pointer;
@@ -369,7 +369,7 @@ body {
 .angels-main a:hover {
   transform: translateY(-3px);
   transform: scale(1.05);
-  background-color: #5a6d3a;
+  background-color: #6a60e2;
 }
 
 
@@ -386,7 +386,7 @@ footer {
   flex-direction: column;
   display: flex;
   color: white;
-  background-color: #5a5a5a;
+  background-color: #3a3a3a;
   background-position: top;
   background-repeat: no-repeat;
   background-size: cover;
