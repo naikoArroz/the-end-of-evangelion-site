@@ -2,6 +2,23 @@
 * {
   box-sizing: border-box;
 }
+
+@keyframes spawn {
+
+  from {
+
+    opacity:0;
+    transform: translatey(12px);
+
+  }
+  to {
+
+    opacity: 1;
+    transform: translateY(0);
+
+  }
+}
+
 .eva-title {
   color: white;
   font-family: "Tinos", "Times New Roman", serif;
@@ -14,7 +31,9 @@
   font-size: 100px;
   margin-top: 5px;
   margin-left: 5px;
+  
 }
+
 .hero {
   position: fixed;
   top: 0;
@@ -26,18 +45,18 @@
   z-index: 99999;
   display: inline-flex;
   align-items: center;
+  animation: spawn 0.45s ease-out forwards;
 }
 
 .hero-button-logo {
+  margin-left: 6px;
   cursor: pointer;
   display: inline-flex;
   height: 30px;
   align-items: center;
   justify-content: center;
-  font-family: "Tinos", "Times New Roman", serif;
   text-transform: uppercase;
   letter-spacing: -0.02em;
-  transform: scaleX(0.75);
   font-weight: 700;
   padding: 3px 6px 3px 6px;
   background-color: #b3b3b3;
@@ -45,6 +64,14 @@
   text-decoration: none;
   border-radius: 0px 9px 9px 9px;
   border: 2px solid #141414;
+  transition: transform 0.2s ease;
+
+}
+
+.hero-button-logo:hover {
+
+  transform: translateY(-3px)
+
 }
 
 body {
@@ -58,14 +85,77 @@ body {
   color: white;
 }
 
+.title-resume {
+
+  color: white;
+  font-family: "Tinos", "Times New Roman", serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  display: flex;
+  transform: scaleX(0.75);
+  transform-origin: left;
+  letter-spacing: -0.02em;
+  font-size: 100px;
+  margin-top: 5px;
+  margin-left: 25px;
+  text-align: center;
+  transition: transform 0.2s ease;
+  
+}
+.title-resume:hover {
+
+  transform: scaleX(0.75) translateY(-3px)
+
+}
+
+.resume {
+
+  border-radius: 8px;
+  background-image: url("images/evangelionbg-resume.jfif");
+  min-height: 640px;
+  background-repeat:no-repeat;
+  background-position: center;
+  background-size: cover;
+  margin-top: 25px;
+  margin-left: 15px;
+  margin-right: 15px;
+  animation: spawn 0.45s ease-out forwards;
+}
+
+.resume p {
+
+  font-size: 25px;
+  margin-left: 15px;
+  text-align: center;
+  padding: 0 20px;
+  line-height: 1.6;
+  transition: transform 0.2s ease;
+  
+
+}
+.resume p:hover {
+
+  transform: translateY(-3px)
+
+}
+
+
 .big-title {
-  margin-top: 35px;
+  margin-top: 55px;
   border-radius: 5px;
   background-image: url("https://i.pinimg.com/1200x/ca/cc/9f/cacc9f7c6e5f7b8339eb8266a3ed8701.jpg");
   height: 150px;
   background-repeat: no-repeat;
+  margin-left: 10px;
+  margin-right: 10px;
   background-size: cover;
-  border-radius: 50px 50px 25px 25px;
+  border-radius: 25px 25px 25px 25px;
+  transition: transform 0.2s ease;
+}
+.big-title:hover {
+
+  transform: translateY(-3px);
+
 }
 
 .characters-main {
@@ -78,7 +168,7 @@ body {
   flex-direction: column;
   margin-left: 20px;
   margin-right: 20px;
-  
+  animation: spawn 0.45s ease-out forwards;
 }
 
 .titles {
@@ -87,6 +177,7 @@ body {
   letter-spacing: -0.02em;
   transform: scaleX(0.75);
   font-weight: 700;
+  animation: spawn 0.45s ease-out forwards;
 }
 
 .characters-card-grid {
@@ -97,6 +188,7 @@ body {
   max-width: 90%;
   margin: 0 auto;
   margin-bottom: 15px;
+  animation: spawn 0.45s ease-out forwards;
 }
 
 .characters-cards {
@@ -111,10 +203,12 @@ body {
   background-color: #222;
   color: #fff;
   transition: transform 0.2s ease;
+  
 }
 .characters-cards:hover {
   transform: translateY(-4px);
   transform: scale(1.05);
+  
 }
 
 .characters-cards img {
@@ -141,9 +235,7 @@ body {
   color: white;
   margin-bottom: 20px;
   cursor: pointer;
-  transition:
-  transform 0.2s ease,
-  background-color 0.2s ease;
+  transition: transform 0.2s ease, background-color 0.2s ease;
 }
 .characters-main a:hover {
   transform: translateY(-3px);
@@ -163,6 +255,7 @@ body {
   padding-top: 20px;
   margin-left: 20px;
   margin-right: 20px;
+  animation: spawn 0.45s ease-out forwards;
 }
 
 .evas-main a {
@@ -176,12 +269,13 @@ body {
   margin-bottom: 20px;
   cursor: pointer;
   transition:
-  transform 0.2s ease,
+  transform 0.2s ease, 
   background-color 0.2s ease;
 }
 
 .evas-main a:hover {
   transform: translateY(-3px);
+  transform: scale(1.05);
   background-color: #5a6d3a;
 }
 
@@ -189,7 +283,7 @@ body {
   display: flex;
   margin-top: 10px;
   border-radius: 10px;
-  background: linear-gradient(180deg, #412e4e, #31414d, #573232);
+  background: linear-gradient(180deg, #474747, #424242, #2b2b2b);
   margin-bottom: 15px;
   align-items: center;
   flex-direction: column;
@@ -198,6 +292,7 @@ body {
   margin-left: 20px;
   margin-right: 20px;
   text-align: center;
+  animation: spawn 0.45s ease-out forwards;
 }
 
 .angels-main a {
@@ -217,6 +312,7 @@ body {
 
 .angels-main a:hover {
   transform: translateY(-3px);
+  transform: scale(1.05);
   background-color: #5a6d3a;
 }
 
