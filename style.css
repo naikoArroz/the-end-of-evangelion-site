@@ -185,6 +185,42 @@ body {
   background-color: #5a6d3a;
 }
 
+.angels-main {
+  display: flex;
+  margin-top: 10px;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #412e4e, #31414d, #573232);
+  margin-bottom: 15px;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: 20px;
+  margin-left: 20px;
+  margin-right: 20px;
+  text-align: center;
+}
+
+.angels-main a {
+  text-align: center;
+  padding: 8px 16px;
+  border: none;
+  width: 90%;
+  border-radius: 8px;
+  background-color: #5a8d9a;
+  color: white;
+  margin-bottom: 20px;
+  cursor: pointer;
+  transition:
+  transform 0.2s ease,
+  background-color 0.2s ease;
+}
+
+.angels-main a:hover {
+  transform: translateY(-3px);
+  background-color: #5a6d3a;
+}
+
+
 footer .eva-title {
   transform-origin: center;
 
