@@ -72,26 +72,25 @@ body {
   display: flex;
   margin-top: 10px;
   border-radius: 10px;
-  background-color: #862b2b;
+  background-color: #050714;
   margin-bottom: 15px;
   align-items: center;
   flex-direction: column;
 }
 
 .titles {
-
-    font-family: "Tinos", "Times New Roman", serif;
-    text-transform: uppercase;
-    letter-spacing: -0.02em;
-    transform: scaleX(0.75);
-    font-weight: 700;
-
+  font-family: "Tinos", "Times New Roman", serif;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  transform: scaleX(0.75);
+  font-weight: 700;
 }
 
 .characters-card-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 15px;
+  width: 90%;
   max-width: 90%;
   margin: 0 auto;
   margin-bottom: 15px;
@@ -99,6 +98,7 @@ body {
 
 .characters-cards {
   display: flex;
+  flex-wrap: wrap;
   flex-direction: column;
   align-items: center;
   text-align: center;
@@ -110,14 +110,13 @@ body {
   transition: transform 0.2s ease;
 }
 .characters-cards:hover {
-
-    transform: translateY(-4px);
-    transform: scale(1.05)
+  transform: translateY(-4px);
+  transform: scale(1.05);
 }
 
 .characters-cards img {
   width: 100%;
-  height: 120px;
+  height: 240px;
   object-fit: cover;
   border-radius: 5px;
   margin-bottom: 10px;
@@ -126,103 +125,93 @@ body {
   font-size: 14px;
   margin-bottom: 15px;
   flex-grow: 1;
+  overflow-wrap: break-word;
+  word-break: break-word;
 }
 .characters-main a {
   text-align: center;
   padding: 8px 16px;
   border: none;
   width: 90%;
-  border-radius:8px;
+  border-radius: 8px;
   background-color: #4a90e2;
   color: white;
   margin-bottom: 20px;
   cursor: pointer;
-  transition: transform 0.2s ease, background-color 0.2s ease;
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
 }
 .characters-main a:hover {
-
-    transform: translateY(-3px);
-    transform: scale(1.05);
-    background-color: #6a60e2;
+  transform: translateY(-3px);
+  transform: scale(1.05);
+  background-color: #6a60e2;
 }
 
 .evas-main {
-
-    display: flex;
-    margin-top: 10px;
-    border-radius: 10px;
-    background-color: #6e906e;
-    margin-bottom: 15px;
-    align-items: center;
-    flex-direction: column;
-
+  display: flex;
+  margin-top: 10px;
+  border-radius: 10px;
+  background-color: #6e906e;
+  margin-bottom: 15px;
+  align-items: center;
+  flex-direction: column;
 }
 
 .evas-card-grid {
-
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 15px;
-    max-width: 90%;
-    margin: 0 auto;
-    margin-bottom: 15px;
-
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  max-width: 90%;
+  margin: 0 auto;
+  margin-bottom: 15px;
 }
 
 .evas-cards {
-
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    padding: 15px;
-    border: 1px solid #444;
-    border-radius: 8px;
-    background-color: #222;
-    color: #fff;
-
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 15px;
+  border: 1px solid #444;
+  border-radius: 8px;
+  background-color: #222;
+  color: #fff;
 }
 
 .evas-cards img {
-
-    width: 100%;
-    height: 120px;
-    object-fit: cover;
-    border-radius: 5px;
-    margin-bottom: 10px;
-
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 5px;
+  margin-bottom: 10px;
 }
 
 .evas-cards p {
-
-    font-size: 14px;
-    margin-bottom: 15px;
-    flex-grow: 1;
-
+  font-size: 14px;
+  margin-bottom: 15px;
+  flex-grow: 1;
 }
 
 .evas-main a {
-
-    text-align: center;
-    padding: 8px 16px;
-    border: none;
-    width: 90%;
-    border-radius: 8px;
-    background-color: #5a8d9a;
-    color: white;
-    margin-bottom: 20px;
-    cursor: pointer;
-    transition: transform 0.2s ease, background-color 0.2s ease;
-
+  text-align: center;
+  padding: 8px 16px;
+  border: none;
+  width: 90%;
+  border-radius: 8px;
+  background-color: #5a8d9a;
+  color: white;
+  margin-bottom: 20px;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
 }
 
 .evas-main a:hover {
-
-    transform: translateY(-3px);
-    background-color: #5a6d3a;
-
+  transform: translateY(-3px);
+  background-color: #5a6d3a;
 }
-
 
 footer .eva-title {
   transform-origin: center;
